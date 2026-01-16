@@ -8,8 +8,8 @@ Overview
 - Deployment: Docker + docker-compose
 
 What's included
-- `backend/` : Spring Boot project skeleton (placeholders)
-- `frontend/` : Angular app skeleton (placeholders)
+- `backend/` : Spring Boot project skeleton 
+- `frontend/` : Angular app skeleton 
 - `sql/` : Initial SQL schema
 - `docker-compose.yml` : Compose file to run MySQL, backend, and frontend
 
